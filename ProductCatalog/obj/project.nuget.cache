@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "a47g4CMBYFE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DELL\\OneDrive\\Bureau\\L3GLRS\\projetCsharp\\evaluation_C#_Aissatou_KANOUTE_L3GLRS\\ProductCatalog\\ProductCatalog.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
